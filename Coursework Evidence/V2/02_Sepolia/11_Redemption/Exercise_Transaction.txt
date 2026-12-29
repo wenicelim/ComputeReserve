@@ -1,0 +1,4 @@
+Sepolia | ComputeReserveV2.exercise(200) | Account 4 | 2.00 GPUH
+Remix status 1 | Block 12432222 | MetaMask balance 1.50 GPUH
+0x8abdf96b07f9ba6bb202a9364d176a67dc572403803d9fabcaed23f82a2f4060
+https://sepolia.etherscan.io/tx/0x8abdf96b07f9ba6bb202a9364d176a67dc572403803d9fabcaed23f82a2f4060

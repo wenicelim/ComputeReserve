@@ -1,0 +1,9 @@
+{
+  simulated: true,
+  dated: 1798487191,
+  batchHours: 12,
+  paidPence: 2000,
+  pricePencePerHour: 200,
+  buyer: '0xaDCeee0F69D664a777236724B5f33a2D2af9Fa34',
+  order: 'V2-A1'
+} 2026-12-28T19:46:31.000Z

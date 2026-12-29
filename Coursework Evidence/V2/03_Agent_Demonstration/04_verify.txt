@@ -1,0 +1,1 @@
+Recorded local issuance matched 0x636cc7f44fb896f88b1f593421dde49d120e671375c808a3920206557b28f3ed [ 0, 0, 0, 0 ] [ 1000, 0, 1000, 0 ]

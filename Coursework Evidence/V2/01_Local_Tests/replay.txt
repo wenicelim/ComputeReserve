@@ -1,0 +1,28 @@
+node V2/review.cjs read
+{
+  simulated: true,
+  dated: 1798487191,
+  batchHours: 12,
+  paidPence: 2000,
+  pricePencePerHour: 200,
+  buyer: '0xaDCeee0F69D664a777236724B5f33a2D2af9Fa34',
+  order: 'V2-A1'
+} 2026-12-28T19:46:31.000Z
+node V2/review.cjs propose 10.00
+{
+  replay: true,
+  chain: 1337,
+  target: '0x2e1B11125f0470aE2c1308Fba56efb6C463777Ae',
+  method: 'propose',
+  args: [
+    '0x90f11c8a9f75bffb278d8abc0c8148e1bceedc24a10413e495176564afd137cd',
+    '0xaDCeee0F69D664a777236724B5f33a2D2af9Fa34',
+    1000,
+    1798487191,
+    '0x47b034c862298dfa918bce2659dca31196981c2e5186505566c46db79fe7bcdc'
+  ]
+}
+node V2/review.cjs propose 10.01
+REJECT: quantity outside paid entitlement or limit
+node V2/review.cjs verify
+Recorded local issuance matched 0x636cc7f44fb896f88b1f593421dde49d120e671375c808a3920206557b28f3ed [ 0, 0, 0, 0 ] [ 1000, 0, 1000, 0 ]

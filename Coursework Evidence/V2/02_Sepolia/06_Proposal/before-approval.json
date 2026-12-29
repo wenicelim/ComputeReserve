@@ -1,0 +1,244 @@
+{
+  "report": {
+    "hash": "0xe1de6c0355ed035ece77ccacb17b8a7bceb98809931d65656e672acc897b7e8f",
+    "block": 12432063,
+    "checkedAtBlock": 12432093,
+    "pending": 1,
+    "used": 0,
+    "supply": 0,
+    "consumed": 0,
+    "buyerBalance": 0,
+    "approvalSimulation": "0x"
+  },
+  "trace": [
+    {
+      "q": {
+        "jsonrpc": "2.0",
+        "method": "eth_chainId",
+        "params": [],
+        "id": 1
+      },
+      "o": {
+        "jsonrpc": "2.0",
+        "result": "0xaa36a7",
+        "id": 1
+      }
+    },
+    {
+      "q": {
+        "jsonrpc": "2.0",
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0xe1de6c0355ed035ece77ccacb17b8a7bceb98809931d65656e672acc897b7e8f"
+        ],
+        "id": 2
+      },
+      "o": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "type": "0x2",
+          "chainId": "0xaa36a7",
+          "nonce": "0xa",
+          "gas": "0x22205",
+          "maxFeePerGas": "0x59696ff7",
+          "maxPriorityFeePerGas": "0x59682f00",
+          "to": "0xc64d94787a768b33a40229732a417a42c3e52b6d",
+          "value": "0x0",
+          "accessList": [],
+          "input": "0xb44e979fd59ee331bd32af6ba2f79a673ff13bfb1f64f85be4663f986345e00298b0a480000000000000000000000000e008eeb4962936f05f17e436d030527f7732677900000000000000000000000000000000000000000000000000000000000003e8000000000000000000000000000000000000000000000000000000006b32c251c6c7f40e78b893c35463d1fcc876eaef34755e0603f61bea96200be137b8eeee",
+          "r": "0x482e5538de94b306045582a5dd50d1d81ff99bf9793585ea4b7726515133ba86",
+          "s": "0xd94dc896409b3af2e11436d082da5cc2fcdb5f6bbc00f28b8720cb8cae934d6",
+          "yParity": "0x1",
+          "v": "0x1",
+          "hash": "0xe1de6c0355ed035ece77ccacb17b8a7bceb98809931d65656e672acc897b7e8f",
+          "blockHash": "0x87da2f67d731dc2e02b43ea5d4e3e19039f4ec88b699d538b2fab36ea3f8f2ce",
+          "blockNumber": "0xbdb2bf",
+          "transactionIndex": "0x82",
+          "from": "0xf0e004c82aaa906246ef79d3010e90ad4c9b0dd1",
+          "gasPrice": "0x5969082e",
+          "blockTimestamp": "0x6b32c320"
+        }
+      }
+    },
+    {
+      "q": {
+        "jsonrpc": "2.0",
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0xe1de6c0355ed035ece77ccacb17b8a7bceb98809931d65656e672acc897b7e8f"
+        ],
+        "id": 3
+      },
+      "o": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "type": "0x2",
+          "status": "0x1",
+          "cumulativeGasUsed": "0x4ede70c",
+          "logs": [
+            {
+              "address": "0xc64d94787a768b33a40229732a417a42c3e52b6d",
+              "topics": [
+                "0xdf5ff56cb3d9314b102d7fac336e90ea710c3d4306071dd621b2619f01e1a98a",
+                "0xd59ee331bd32af6ba2f79a673ff13bfb1f64f85be4663f986345e00298b0a480"
+              ],
+              "data": "0x9f297b632d67d768643dd941ac96d04005a19d4946e6c80050ee3e7a3ed21788",
+              "blockHash": "0x87da2f67d731dc2e02b43ea5d4e3e19039f4ec88b699d538b2fab36ea3f8f2ce",
+              "blockNumber": "0xbdb2bf",
+              "blockTimestamp": "0x6b32c320",
+              "transactionHash": "0xe1de6c0355ed035ece77ccacb17b8a7bceb98809931d65656e672acc897b7e8f",
+              "transactionIndex": "0x82",
+              "logIndex": "0x21e",
+              "removed": false
+            }
+          ],
+          "logsBloom": "0x00000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000204000000000020000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000000000000200000000",
+          "transactionHash": "0xe1de6c0355ed035ece77ccacb17b8a7bceb98809931d65656e672acc897b7e8f",
+          "transactionIndex": "0x82",
+          "blockHash": "0x87da2f67d731dc2e02b43ea5d4e3e19039f4ec88b699d538b2fab36ea3f8f2ce",
+          "blockNumber": "0xbdb2bf",
+          "gasUsed": "0x21d98",
+          "effectiveGasPrice": "0x5969082e",
+          "from": "0xf0e004c82aaa906246ef79d3010e90ad4c9b0dd1",
+          "to": "0xc64d94787a768b33a40229732a417a42c3e52b6d",
+          "contractAddress": null
+        }
+      }
+    },
+    {
+      "q": {
+        "jsonrpc": "2.0",
+        "method": "eth_blockNumber",
+        "params": [],
+        "id": 4
+      },
+      "o": {
+        "jsonrpc": "2.0",
+        "result": "0xbdb2dd",
+        "id": 4
+      }
+    },
+    {
+      "q": {
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0xcB77Fe479279f0700820A0A2C842360EbD2d7a79",
+            "to": "0xC64d94787a768B33A40229732a417a42c3e52B6D",
+            "data": "0x1808eeb89f297b632d67d768643dd941ac96d04005a19d4946e6c80050ee3e7a3ed21788"
+          },
+          "0xbdb2dd"
+        ],
+        "id": 5
+      },
+      "o": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000001"
+      }
+    },
+    {
+      "q": {
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0xcB77Fe479279f0700820A0A2C842360EbD2d7a79",
+            "to": "0xC64d94787a768B33A40229732a417a42c3e52B6D",
+            "data": "0xb07c411fd59ee331bd32af6ba2f79a673ff13bfb1f64f85be4663f986345e00298b0a480"
+          },
+          "0xbdb2dd"
+        ],
+        "id": 6
+      },
+      "o": {
+        "jsonrpc": "2.0",
+        "id": 6,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "q": {
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0xcB77Fe479279f0700820A0A2C842360EbD2d7a79",
+            "to": "0xC64d94787a768B33A40229732a417a42c3e52B6D",
+            "data": "0x18160ddd"
+          },
+          "0xbdb2dd"
+        ],
+        "id": 7
+      },
+      "o": {
+        "jsonrpc": "2.0",
+        "id": 7,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "q": {
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0xcB77Fe479279f0700820A0A2C842360EbD2d7a79",
+            "to": "0xC64d94787a768B33A40229732a417a42c3e52B6D",
+            "data": "0x67636574"
+          },
+          "0xbdb2dd"
+        ],
+        "id": 8
+      },
+      "o": {
+        "jsonrpc": "2.0",
+        "id": 8,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "q": {
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0xcB77Fe479279f0700820A0A2C842360EbD2d7a79",
+            "to": "0xC64d94787a768B33A40229732a417a42c3e52B6D",
+            "data": "0x70a08231000000000000000000000000e008eeb4962936f05f17e436d030527f77326779"
+          },
+          "0xbdb2dd"
+        ],
+        "id": 9
+      },
+      "o": {
+        "jsonrpc": "2.0",
+        "id": 9,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "q": {
+        "jsonrpc": "2.0",
+        "method": "eth_call",
+        "params": [
+          {
+            "from": "0xcB77Fe479279f0700820A0A2C842360EbD2d7a79",
+            "to": "0xC64d94787a768B33A40229732a417a42c3e52B6D",
+            "data": "0x08a28f2cd59ee331bd32af6ba2f79a673ff13bfb1f64f85be4663f986345e00298b0a480000000000000000000000000e008eeb4962936f05f17e436d030527f7732677900000000000000000000000000000000000000000000000000000000000003e8000000000000000000000000000000000000000000000000000000006b32c251c6c7f40e78b893c35463d1fcc876eaef34755e0603f61bea96200be137b8eeee"
+          },
+          "0xbdb2dd"
+        ],
+        "id": 10
+      },
+      "o": {
+        "jsonrpc": "2.0",
+        "id": 10,
+        "result": "0x"
+      }
+    }
+  ]
+}

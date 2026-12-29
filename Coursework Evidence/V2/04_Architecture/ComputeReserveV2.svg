@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1020" width="1500" height="1020" font-family="Arial, sans-serif"><title>ComputeReserve V2 issuance, transfer and redemption</title>
+<rect x='0' y='0' width='1500' height='1020' fill='#FFFFFF'/>
+<text x='47' y='74' font-size='46' font-weight='700' fill='#122C43'>ComputeReserve V2</text>
+<text x='51' y='114' font-size='24' font-weight='400' fill='#122C43'>GPU-hour claims   /   ERC-20   /   1 GPUH = 100 base units</text>
+<text x='1125' y='71' font-size='24' font-weight='700' fill='#285495'>SEPOLIA   /   11155111</text>
+<rect x='28' y='146' width='1444' height='288' fill='#E3F3EF'/>
+<text x='53' y='186' font-size='24' font-weight='700' fill='#006D68'>OFF-CHAIN    /    Simulated settlement and human authorisation</text>
+<rect x='54' y='211' width='424' height='202' fill='#FFFFFF'/>
+<rect x='54' y='211' width='424' height='6' fill='#006D68'/>
+<text x='71' y='257' font-size='26' font-weight='700' fill='#006D68'>01   Issuer and payment data</text>
+<text x='71' y='298' font-size='21' font-weight='400' fill='#122C43'>GPU provider sets a 12-hour cap.</text>
+<text x='71' y='329' font-size='21' font-weight='400' fill='#122C43'>Buyer pays issuer £20 at £2/hour.</text>
+<text x='71' y='360' font-size='21' font-weight='400' fill='#122C43'>A dated payment record identifies</text>
+<text x='71' y='391' font-size='21' font-weight='400' fill='#122C43'>the buyer and order (simulated).</text>
+<rect x='538' y='211' width='424' height='202' fill='#FFFFFF'/>
+<rect x='538' y='211' width='424' height='6' fill='#006D68'/>
+<text x='555' y='257' font-size='26' font-weight='700' fill='#006D68'>02   Supervised AI agent</text>
+<text x='555' y='298' font-size='21' font-weight='400' fill='#122C43'>Reads the record and Sepolia state.</text>
+<text x='555' y='329' font-size='21' font-weight='400' fill='#122C43'>Code checks payment and limits.</text>
+<text x='555' y='360' font-size='21' font-weight='400' fill='#122C43'>10.00 GPUH passes, 10.01 fails.</text>
+<text x='555' y='391' font-size='21' font-weight='400' fill='#122C43'>Prepares a proposal. No signing key.</text>
+<rect x='1022' y='211' width='424' height='202' fill='#FFFFFF'/>
+<rect x='1022' y='211' width='424' height='6' fill='#006D68'/>
+<text x='1039' y='257' font-size='26' font-weight='700' fill='#006D68'>03   Human signers</text>
+<text x='1039' y='298' font-size='21' font-weight='400' fill='#122C43'>Registrar (A1) signs propose().</text>
+<text x='1039' y='329' font-size='21' font-weight='400' fill='#122C43'>Reviewer (A2) checks the same</text>
+<text x='1039' y='360' font-size='21' font-weight='400' fill='#122C43'>intent, then signs approveIssue().</text>
+<text x='1039' y='391' font-size='21' font-weight='400' fill='#122C43'>One student controls both wallets.</text>
+<path d='M 486 312 L 529 312' stroke='#122C43' stroke-width='4'/>
+<path d='M 517 321 L 529 312' stroke='#122C43' stroke-width='4'/>
+<path d='M 517 303 L 529 312' stroke='#122C43' stroke-width='4'/>
+<path d='M 970 312 L 1013 312' stroke='#122C43' stroke-width='4'/>
+<path d='M 1001 321 L 1013 312' stroke='#122C43' stroke-width='4'/>
+<path d='M 1001 303 L 1013 312' stroke='#122C43' stroke-width='4'/>
+<rect x='28' y='485' width='1444' height='298' fill='#E9EFF9'/>
+<text x='53' y='526' font-size='24' font-weight='700' fill='#285495'>ON-CHAIN    /    ComputeReserveV2 on Ethereum Sepolia</text>
+<text x='53' y='469' font-size='20' font-weight='400' fill='#122C43'>The agent reads contract state and checks receipts through recorded RPC calls.</text>
+<path d='M 1234 421 L 1234 533' stroke='#122C43' stroke-width='4'/>
+<path d='M 1243 521 L 1234 533' stroke='#122C43' stroke-width='4'/>
+<path d='M 1225 521 L 1234 533' stroke='#122C43' stroke-width='4'/>
+<rect x='1022' y='545' width='424' height='202' fill='#FFFFFF'/>
+<rect x='1022' y='545' width='424' height='6' fill='#285495'/>
+<text x='1039' y='591' font-size='26' font-weight='700' fill='#285495'>04   Issuance controls</text>
+<text x='1039' y='632' font-size='21' font-weight='400' fill='#122C43'>Check roles, unused ID, evidence</text>
+<text x='1039' y='663' font-size='21' font-weight='400' fill='#122C43'>age ≤ 24 hours and matching intent.</text>
+<text x='1039' y='694' font-size='21' font-weight='400' fill='#122C43'>Supply + consumed + new units</text>
+<text x='1039' y='725' font-size='21' font-weight='400' fill='#122C43'>must stay within 1,200 units.</text>
+<rect x='538' y='545' width='424' height='202' fill='#FFFFFF'/>
+<rect x='538' y='545' width='424' height='6' fill='#285495'/>
+<text x='555' y='591' font-size='26' font-weight='700' fill='#285495'>05   Mint and transfer</text>
+<text x='555' y='632' font-size='21' font-weight='400' fill='#122C43'>Mint 10.00 GPUH to Student A.</text>
+<text x='555' y='663' font-size='21' font-weight='400' fill='#122C43'>A sends 3.50 to B and 1.00 each</text>
+<text x='555' y='694' font-size='21' font-weight='400' fill='#122C43'>to three friends across the run.</text>
+<text x='555' y='725' font-size='21' font-weight='400' fill='#122C43'>Friend 3 receives after redemption.</text>
+<rect x='54' y='545' width='424' height='202' fill='#FFFFFF'/>
+<rect x='54' y='545' width='424' height='6' fill='#285495'/>
+<text x='71' y='591' font-size='26' font-weight='700' fill='#285495'>06   Holder redemption</text>
+<text x='71' y='632' font-size='21' font-weight='400' fill='#122C43'>Student B calls exercise(200).</text>
+<text x='71' y='663' font-size='21' font-weight='400' fill='#122C43'>Burn 2.00 GPUH and record usage.</text>
+<text x='71' y='694' font-size='21' font-weight='400' fill='#122C43'>Minimum exercise is 0.25 GPUH.</text>
+<text x='71' y='725' font-size='21' font-weight='400' fill='#122C43'>B retains 1.50 GPUH.</text>
+<path d='M 1014 646 L 971 646' stroke='#122C43' stroke-width='4'/>
+<path d='M 983 637 L 971 646' stroke='#122C43' stroke-width='4'/>
+<path d='M 983 655 L 971 646' stroke='#122C43' stroke-width='4'/>
+<path d='M 530 646 L 487 646' stroke='#122C43' stroke-width='4'/>
+<path d='M 499 637 L 487 646' stroke='#122C43' stroke-width='4'/>
+<path d='M 499 655 L 487 646' stroke='#122C43' stroke-width='4'/>
+<rect x='28' y='825' width='1444' height='112' fill='#FFF2DE'/>
+<path d='M 266 755 L 266 817' stroke='#122C43' stroke-width='4'/>
+<path d='M 275 805 L 266 817' stroke='#122C43' stroke-width='4'/>
+<path d='M 257 805 L 266 817' stroke='#122C43' stroke-width='4'/>
+<text x='53' y='866' font-size='24' font-weight='700' fill='#904812'>OFF-CHAIN    /    GPU provider owes the service (delivery unproven)</text>
+<text x='53' y='908' font-size='22' font-weight='400' fill='#122C43'>The Exercised event records a claim. Scheduling, actual GPU delivery and proof of performance remain outside the contract.</text>
+<text x='49' y='985' font-size='23' font-weight='700' fill='#122C43'>Batch reconciliation</text>
+<text x='341' y='985' font-size='23' font-weight='700' fill='#285495'>8.00 outstanding   +   2.00 consumed   +   2.00 unissued   =   12.00 GPUH</text>
+</svg>
+

@@ -1,0 +1,28 @@
+SUPERVISED ISSUANCE | OFFLINE REPLAY | no transaction
+> node V2/review.cjs read
+{
+  simulated: true,
+  dated: 1798487191,
+  batchHours: 12,
+  paidPence: 2000,
+  pricePencePerHour: 200,
+  buyer: '0xaDCeee0F69D664a777236724B5f33a2D2af9Fa34',
+  order: 'V2-A1'
+} 2026-12-28T19:46:31.000Z
+> node V2/review.cjs propose 10.00
+PROPOSAL ONLY | 10.00 GPUH = 1000 units
+> node V2/review.cjs propose 10.01
+REJECT: quantity outside paid entitlement or limit
+> node V2/review.cjs verify
+Recorded local issuance matched 0x636cc7f44fb896f88b1f593421dde49d120e671375c808a3920206557b28f3ed [ 0, 0, 0, 0 ] [ 1000, 0, 1000, 0 ]
+> node V2/sepolia.cjs replay
+Recorded pre-approval simulation matched. 1001 rejected by payment check.
+> node Coursework Evidence/V2/03_Agent_Demonstration/verify.cjs
+HISTORICAL SEPOLIA | simulated payment | no signing
+CR-SEP-001 2026-12-28T20:10:57.000Z 2000 pence at 200 pence per GPUH
+Target 0xC64d94787a768B33A40229732a417a42c3e52B6D Buyer 0xe008EEb4962936F05f17e436D030527F77326779
+PASS propose 0xf0E004c82aaa906246ef79d3010e90ad4c9B0Dd1 block 12432063 0xe1de6c0355ed035ece77ccacb17b8a7bceb98809931d65656e672acc897b7e8f
+PASS approveIssue 0xcB77Fe479279f0700820A0A2C842360EbD2d7a79 block 12432110 0x452b4219dd2d652ad9817f68d31ac30a2c993a5e8b24fd43fd2c7fb4a274a594
+All five inputs match. Pending 1 -> 0, used 0 -> 1, supply and buyer 0 -> 1000 (10.00 GPUH).
+PASS | original and fresh local V2 results match across 12 tests, including 7 rejections.
+

@@ -1,0 +1,4 @@
+Friend 2 - Remix status 1, block 12432189
+Student A sent 100 base units (1.00 GPUH). MetaMask balance after both transfers 4.50 GPUH.
+0x5eccb42c00f4df14514a4848185c162cff0f5d221a39ec1bfa751cdad3219ce1
+https://sepolia.etherscan.io/tx/0x5eccb42c00f4df14514a4848185c162cff0f5d221a39ec1bfa751cdad3219ce1

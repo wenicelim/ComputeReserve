@@ -1,0 +1,13 @@
+{
+  replay: true,
+  chain: 1337,
+  target: '0x2e1B11125f0470aE2c1308Fba56efb6C463777Ae',
+  method: 'propose',
+  args: [
+    '0x90f11c8a9f75bffb278d8abc0c8148e1bceedc24a10413e495176564afd137cd',
+    '0xaDCeee0F69D664a777236724B5f33a2D2af9Fa34',
+    1000,
+    1798487191,
+    '0x47b034c862298dfa918bce2659dca31196981c2e5186505566c46db79fe7bcdc'
+  ]
+}

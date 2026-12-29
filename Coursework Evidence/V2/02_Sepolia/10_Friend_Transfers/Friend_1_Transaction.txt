@@ -1,0 +1,4 @@
+Friend 1 - Remix receipt, block 12432170, status 1
+ComputeReserveV2 transfer from Student A | 100 base units = 1.00 GPUH
+0x26de87fcfaf0f2264ab258d3d7ccca73b1fd3bafc883e6de4dac3fb3edcc2391
+https://sepolia.etherscan.io/tx/0x26de87fcfaf0f2264ab258d3d7ccca73b1fd3bafc883e6de4dac3fb3edcc2391

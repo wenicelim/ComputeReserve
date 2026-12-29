@@ -1,0 +1,9 @@
+Remix screenshot readings reported for Sepolia 0xC64d94787a768B33A40229732a417a42c3e52B6D. Network and address are from the deployment record, outside the screenshot crops.
+name = ComputeReserve
+symbol = GPUH
+decimals = 2
+capacity = 1200
+consumed = 0
+totalSupply = 0
+registrar = 0xf0E004c82aaa906246ef79d3010e90ad4c9B0Dd1
+approver = 0xcB77Fe479279f0700820A0A2C842360EbD2d7a79

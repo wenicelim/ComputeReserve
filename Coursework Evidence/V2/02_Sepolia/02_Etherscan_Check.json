@@ -1,0 +1,17 @@
+{
+  "source": "https://sepolia.etherscan.io/tx/0xabee74de729ddbb8374ccd51cec6787800a6edc27c3efb81ffdfa58e51eb5207",
+  "network": "Sepolia",
+  "chainId": 11155111,
+  "contract": "0xC64d94787a768B33A40229732a417a42c3e52B6D",
+  "block": "12431963",
+  "addresses": [
+    "/address/0xc64d94787a768b33a40229732a417a42c3e52b6d",
+    "/address/0xf0E004c82aaa906246ef79d3010e90ad4c9B0Dd1",
+    "/address/0xc64d94787a768b33a40229732a417a42c3e52b6d"
+  ],
+  "reviewer": "0xcB77Fe479279f0700820A0A2C842360EbD2d7a79",
+  "capacityUnits": 1200,
+  "compiler": "0.8.30+commit.73712a01.Emscripten.clang",
+  "exactMatch": true,
+  "success": true
+}

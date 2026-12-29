@@ -1,0 +1,12 @@
+old record date
+registrar proposal [ 0, 0, 0, 0 ]
+self approval reviewer only
+changed buyer unmatched
+simulated reviewer approval [ 1000, 0, 1000, 0 ]
+duplicate invalid or used id
+transfer 3.50 GPUH [ 1000, 0, 650, 350 ]
+exercise 0.24 minimum 0.25 GPUH
+exercise minimum 0.25 [ 975, 25, 650, 325 ]
+exercise 1.75 [ 800, 200, 650, 150 ]
+oversell by 0.01 capacity
+above mandate mandate

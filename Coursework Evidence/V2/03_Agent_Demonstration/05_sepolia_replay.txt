@@ -1,0 +1,18 @@
+{
+  chain: 11155111,
+  block: 12432047,
+  target: '0xC64d94787a768B33A40229732a417a42c3e52B6D',
+  from: '0xf0E004c82aaa906246ef79d3010e90ad4c9B0Dd1',
+  method: 'propose',
+  fields: {
+    id: '0xd59ee331bd32af6ba2f79a673ff13bfb1f64f85be4663f986345e00298b0a480',
+    to: '0xe008EEb4962936F05f17e436D030527F77326779',
+    units: 1000,
+    dated: 1798488657,
+    evidence: '0xc6c7f40e78b893c35463d1fcc876eaef34755e0603f61bea96200be137b8eeee'
+  },
+  intent: '0x9f297b632d67d768643dd941ac96d04005a19d4946e6c80050ee3e7a3ed21788',
+  expires: '2026-12-29T20:10:57.000Z',
+  negativeTest: '1001 rejected by payment check',
+  status: 'eth_call simulation only, awaiting human review'
+}
