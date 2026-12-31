@@ -2,7 +2,13 @@
 
 A prepaid GPU-hour prototype on Ethereum Sepolia. One GPUH represents one hour of computing time, divided into 100 units of 36 seconds. The provider, £20 payment and 12-hour allocation are simulated. An exercise records a claim and cannot prove delivery.
 
-**Walkthrough** — recording pending. Add the accessible video link before submission.
+## Project Walkthrough
+
+[Download the narrated ComputeReserve walkthrough (MP4, 4:53)](./ComputeReserve-Walkthrough.mp4?raw=true)
+
+The walkthrough demonstrates the tokenisation of GPU computing
+hours, supervised AI-assisted issuance, two-stage human approval,
+fractional transfers, redemption and smart contract validation.
 
 ![Architecture](Coursework%20Evidence/V2/04_Architecture/ComputeReserveV2.png)
 
